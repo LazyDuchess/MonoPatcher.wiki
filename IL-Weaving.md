@@ -1,4 +1,7 @@
-Mono Patcher also allows you to replace methods using IL (Intermediate Language).
+> [!IMPORTANT]  
+> This feature depends on having the ASI installed.
+
+Mono Patcher also allows you to replace methods using IL (Intermediate Language). Although this is a lot more advanced - most of the time you might be better off with a simple replacement.
 
 Unlike replacements, these modifications can stack on top of eachother, although they are harder to write as you need to know about the C# bytecode. They're also a bit more limited than replacements, as custom metadata like strings or type references can't be added to methods.
 
