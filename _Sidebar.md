@@ -22,3 +22,5 @@
 * [Checking in-game](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-in-game)
 * [Checking logs](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-logs)
 * [Checking in-script](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-in-script)
+
+# [IL Weaving](https://github.com/LazyDuchess/MonoPatcher/wiki/IL-Weaving)
