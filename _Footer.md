@@ -1,0 +1,1 @@
+Do not redistribute Mono Patcher with your own mods. Simply link to the download page for it.
