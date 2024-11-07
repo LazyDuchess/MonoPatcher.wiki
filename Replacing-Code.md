@@ -45,3 +45,5 @@ If for whatever reason you don't wish to use the [ReplaceMethod] attribute, feel
 You can then call the `MonoPatcher.ReplaceMethod(MethodInfo originalMethod, MethodInfo replacementMethod)` method to execute the replacement manually.
 
 The Property version of this is `MonoPatcher.ReplaceProperty(PropertyInfo originalProp, PropertyInfo replacementProp)`. You just need to provide `PropertyInfo` instances instead.
+
+Continue to [Working with replaced methods](https://github.com/LazyDuchess/MonoPatcher/wiki/Working-with-replaced-methods) to learn the caveats of replaced methods and how to access instance data.
