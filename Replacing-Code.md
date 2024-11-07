@@ -25,7 +25,7 @@ private string SimFullNamePatch
 }
 ```
 
-#Types
+# Types
 TypePatch attributes can be stuck on top of class or struct definitions to have Mono Patcher automatically go through its methods and properties and replace the matching ones from the original class.
 ```c#
 [TypePatch(typeof(Lot))]
