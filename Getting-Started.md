@@ -1,4 +1,3 @@
-# Getting Started with Mono Patcher
 This guide is going to assume that you're familiar with [Sims 3 Script Modding](https://modthesims.info/wiki.php?title=Tutorial:Sims_3_Pure_Scripting_Modding) already, so it won't walk you through creating a C# project and extracting and referencing Sims 3 libraries.
 
 To being development, you should clone this repository by using a Git tool or just [downloading the source code as a zip](https://github.com/LazyDuchess/MonoPatcher/archive/refs/heads/main.zip).
