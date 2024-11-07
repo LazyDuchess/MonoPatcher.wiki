@@ -1,0 +1,5 @@
+[Home](https://github.com/LazyDuchess/MonoPatcher/wiki)
+# [Getting Started](https://github.com/LazyDuchess/MonoPatcher/wiki/Getting-Started)
+# [Replacing Code](https://github.com/LazyDuchess/MonoPatcher/wiki/Replacing-Code)
+# [Working with replaced methods](https://github.com/LazyDuchess/MonoPatcher/wiki/Working-with-replaced-methods)
+# [Compatibility and Logging](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging)
