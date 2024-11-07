@@ -33,7 +33,7 @@ public string ToTooltipString()
 }
 ```
 
-# Adding new methods
+# Adding new methods to existing class
 
 Keep in mind that Mono Patcher only replaces existing methods; It can't add new ones to existing classes. The code below will not work:
 
