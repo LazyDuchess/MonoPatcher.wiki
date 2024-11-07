@@ -25,9 +25,9 @@ These values are both accessible from the C# library.
 ```c#
 private void CheckCompatibility()
 {
-    if (MonoPatcher.Version.Compare("1.0.0") == Version.CompareResult.Higher)
+    if (MonoPatcher.Version.CompareTo("1.0.0") == Version.CompareResult.Lower)
     {
-        SimpleMessageDialog.Show("Error", $"Your version of Mono Patcher is too low! 1.0.0 is required, you're currently on {MonoPatcher.Version}. Please update.");
+        SimpleMessageDialog.Show("Error", $"Your version of Mono Patcher is too old! 1.0.0 is required, you're currently on {MonoPatcher.Version}. Please update.");
     }
 
     if (MonoPatcher.InitializationType != MonoPatcher.InitializationTypes.CPP)
