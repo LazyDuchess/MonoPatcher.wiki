@@ -43,3 +43,5 @@ The `[Plugin]` attribute tells MonoPatcher to create this class as soon as possi
 Since the mod instantiation is handled by MonoPatcher, you do not need to create a Tuning XML and Tunable instantiator field as you would have to with normal script mods.
 
 Now that you're done setting up, you can begin coding! You might want to take a look at the [SamplePatches](https://github.com/LazyDuchess/MonoPatcher/tree/main/Samples/SamplePatches) project included in the repository, as it includes example code on how to replace methods.
+
+Move to [Replacing Code](https://github.com/LazyDuchess/MonoPatcher/wiki/Replacing-Code) to learn how to start replacing methods in your script.
