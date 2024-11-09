@@ -1,5 +1,7 @@
 [Home](https://github.com/LazyDuchess/MonoPatcher/wiki)
 
+# General
+
 ## [Getting Started](https://github.com/LazyDuchess/MonoPatcher/wiki/Getting-Started)
 
 * [Setting up the Visual Studio project](https://github.com/LazyDuchess/MonoPatcher/wiki/Getting-Started#setting-up-the-visual-studio-project)
@@ -22,5 +24,7 @@
 * [Checking in-game](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-in-game)
 * [Checking logs](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-logs)
 * [Checking in-script](https://github.com/LazyDuchess/MonoPatcher/wiki/Compatibility-and-Logging#checking-in-script)
+
+# Advanced
 
 ## [IL Weaving](https://github.com/LazyDuchess/MonoPatcher/wiki/IL-Weaving)
