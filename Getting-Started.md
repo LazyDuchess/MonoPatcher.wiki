@@ -35,7 +35,7 @@ namespace SamplePatches
 }
 ```
 
-The `[Plugin]` attribute tells MonoPatcher to create this class as soon as possible and apply all of its method replacements.
+The `[Plugin]` attribute tells MonoPatcher to create this class as soon as possible and apply all of the replacements present in the mod's assembly.
 
 Alternatively, you can manually apply your method replacements like so:
 
