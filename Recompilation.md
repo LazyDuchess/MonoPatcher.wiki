@@ -38,7 +38,7 @@ using (new ForceRecompilation())
 
 Any method calls you wrap inside a `using (new ForceRecompilation())` block will be forcefully re-compiled and executed.
 
-Since we simply want the method to be recompiled and not executed, we can check if we're recompiling and exit out early - therefore not doing anything if we are, by checking the `ForceRecompilation.Active` variable:
+Since we simply want the method to be recompiled and not executed, we can check if we're recompiling and exit out early - therefore not doing anything if we are, by checking the `ForceRecompilation.Active` variable in the replacement method:
 
 ```c#
 // Don't spawn clothing piles.
