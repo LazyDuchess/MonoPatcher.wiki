@@ -28,3 +28,4 @@
 # Advanced
 
 ## [IL Weaving](https://github.com/LazyDuchess/MonoPatcher/wiki/IL-Weaving)
+## [Recompilation](https://github.com/LazyDuchess/MonoPatcher/wiki/Recompilation)
