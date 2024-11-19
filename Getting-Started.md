@@ -30,15 +30,33 @@ namespace SamplePatches
     [Plugin]
     public class Main
     {
+
+    }
+}
+```
+
+The `[Plugin]` attribute tells MonoPatcher to create this class as soon as possible and apply all of its method replacements.
+
+Alternatively, you can manually apply your method replacements like so:
+
+```c#
+using MonoPatcherLib;
+
+namespace SamplePatches
+{
+    [Plugin(false)]
+    public class Main
+    {
         public Main()
         {
+            // Apply all patches
             MonoPatcher.PatchAll();
         }
     }
 }
 ```
 
-The `[Plugin]` attribute tells MonoPatcher to create this class as soon as possible. When this happens, the `MonoPatcher.PatchAll()` function will execute all hooks present in your mod. We want to do this in here, as early as possible, as methods can only consistently be replaced if they haven't been executed by the game already.
+Here you manually apply patches in your class constructor which is called on initialization. Note the (false) in the Plugin attribute - this lets MonoPatcher know that you don't want your replacements applied automatically. This can be useful if you don't want to apply your patches if a certain condition isn't met (Think mod or game version incompatibilities)
 
 Since the mod instantiation is handled by MonoPatcher, you do not need to create a Tuning XML and Tunable instantiator field as you would have to with normal script mods.
 
