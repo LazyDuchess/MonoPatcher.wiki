@@ -3,7 +3,7 @@
 ## What they are
 
 MonoPatcher plugins are native 32-bit Windows DLLs that MonoPatcher will load when the game starts.  
-They provide an easy way to have your DLLs be loaded into the game's process, and an easy to make native code available to .NET script mods.
+They provide an easy way to have your DLLs be loaded into the game's process, and an easy way to make native code available to .NET script mods.
 
 > [!IMPORTANT]
 > MonoPatcher plugins will work only if MonoPatcher's `MonoPatcher.asi` file and `wininet.dll` file are present in the game's `Game\Bin` directory.
