@@ -2,6 +2,8 @@
 
 # General
 
+## [MonoPatcher Plugin Usage](https://github.com/LazyDuchess/MonoPatcher/wiki/MonoPatcher-Plugin-Usage)
+
 ## [Getting Started](https://github.com/LazyDuchess/MonoPatcher/wiki/Getting-Started)
 
 * [Setting up the Visual Studio project](https://github.com/LazyDuchess/MonoPatcher/wiki/Getting-Started#setting-up-the-visual-studio-project)
@@ -29,3 +31,4 @@
 
 ## [IL Weaving](https://github.com/LazyDuchess/MonoPatcher/wiki/IL-Weaving)
 ## [Recompilation](https://github.com/LazyDuchess/MonoPatcher/wiki/Recompilation)
+## [MonoPatcher Plugin Development](https://github.com/LazyDuchess/MonoPatcher/wiki/MonoPatcher-Plugin-Development)
