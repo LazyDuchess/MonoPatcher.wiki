@@ -21,7 +21,7 @@ var sim = (Sim)(this as object);
 So the finished replacement would look something like this:
 
 ```c#
-[ReplaceMethod(typeof(Sim), "SpawnClothingPileOneShot")]
+[ReplaceMethod(typeof(Sim), "ToTooltipString")]
 public string ToTooltipString()
 {
     var sim = (Sim)(this as object);
